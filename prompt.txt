@@ -1,0 +1,17 @@
+Dinner Table Argument Line V3 — builder brief (parent task 19:14 WIB 2 Des 2026).
+
+Bounty: u-hamsyh-the-dinner-table-argument-line-7ea9b9b1 ($2, top 5, FREE,
+program/v1 one-liner). Final 21:10 WIB 2 Des. V3 chases Top 1 per Karmila
+19:10 WIB ("kejer semua Minis sampe top rank 1").
+
+Angle (Best-of-19 + Strict Judge + pairwise top-5, winner #17): the
+fake-polite last-slice grab — the hand moves while the mouth performs
+"does anyone want this". The line calls the bluff: not asking,
+announcing. Beat V2's gravy-boat angle in pairwise, margin 2 (criterion-1
+directness + relatability + brevity). V1 (secret recipe, R1 553/2289,
+584934) and V2 (gravy boat, 126 chars) were read for differentiation
+only; all code in main.py is fresh in this session.
+
+Line (114 chars, 20 words, one sentence): "The person who reaches for
+the last slice while saying 'does anyone want this' is not asking, they
+are announcing."
